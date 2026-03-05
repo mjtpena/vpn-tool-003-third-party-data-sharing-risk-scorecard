@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Assess risks before enabling external data flows with partners." />
+  <title>Third-Party Data Sharing Risk Scorecard</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Security</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "Third-Party Data Sharing Risk Scorecard", "description": "Assess risks before enabling external data flows with partners.", "category": "Security", "type": "scorecard", "criteria": [{"name": "Third-Party Data Sharing Risk impact fit", "weight": 5}, {"name": "Data quality controls", "weight": 4}, {"name": "Lineage and observability", "weight": 4}, {"name": "Access governance", "weight": 3}, {"name": "Migration and reconciliation rigor", "weight": 3}, {"name": "Privacy and retention compliance", "weight": 4}]};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
